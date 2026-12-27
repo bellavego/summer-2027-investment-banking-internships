@@ -2,17 +2,17 @@
 
 Summer 2027 investment banking internships still open, by state, for current juniors (class of 2028). MBA, master's and PhD programs are left out.
 
-**How to open a role**
+**15 jobs on this list are free to open. No account needed.** Click a title, then Apply on its page takes you to the original posting.
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level), [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+**Every job here is free today.** When a new one is posted, members see its employer and link 3 days before it is free here: [see the matching page on BellAveGo](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-new). Membership is a 7-day trial, card needed, then $17 a month.
 
 **15 open postings from 11 employers on our board** · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.search)
 
 **Employers with the most open roles:** Scotiabank (3), Cantor Fitzgerald (2), JPMorgan Chase (2). 6 postings state pay.
 
 Jump to: [New York (6)](#new-york-6) · [Chicago and Illinois (1)](#chicago-and-illinois-1) · [Texas (3)](#texas-3) · [Other states (5)](#other-states-5)
+
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
 ## New York (6)
 
@@ -61,12 +61,13 @@ Jump to: [New York (6)](#new-york-6) · [Chicago and Illinois (1)](#chicago-and-
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
 
 ## Related lists
 
 - [Summer 2027 Real Estate Internships](../../../summer-2027-real-estate-internships)
 - [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](../../../summer-2027-private-equity-internships)
+- [Summer 2027 Finance Internships in New York City](../../../summer-2027-finance-internships-nyc)
 - [Summer 2027 Finance Internships and Law Internships](../../../summer-2027-internships-finance-law)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [Summer 2028 Finance Internships](../../../summer-2028-finance-internships)
@@ -76,7 +77,6 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
 - [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
 - [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
-- [Quant Internships and New Grad Jobs 2027](../../../quant-internships-new-grad-2027)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
