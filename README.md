@@ -4,7 +4,7 @@
 
 Summer 2027 investment banking internships still open, by state, for current juniors (class of 2028). MBA, master's and PhD programs are left out.
 
-**17 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
+**17 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
 
 Jump to: [New York (6)](#new-york-6) · [Chicago and Illinois (1)](#chicago-and-illinois-1) · [Texas (3)](#texas-3) · [Other states (7)](#other-states-7) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
