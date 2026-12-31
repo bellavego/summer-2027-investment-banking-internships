@@ -4,15 +4,15 @@
 
 Summer 2027 investment banking internships still open, by state, for current juniors (class of 2028). MBA, master's and PhD programs are left out.
 
-**16 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
+**16 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-account). 1 on this list is that new today: [see the title](#new-in-the-last-3-days-1).
 
-Jump to: [New York (5)](#new-york-5) · [Chicago and Illinois (1)](#chicago-and-illinois-1) · [Texas (3)](#texas-3) · [Other states (7)](#other-states-7) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
-
-**Closing in the next 14 days (1 job)**
+**Closing in the next 60 days (1 job)**
 
 - **Jan 3** · [2027 Summer Analyst Program](https://www.bellavego.com/jobs/harbor-view-advisors-2027-summer-analyst-program-924ba1c?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-closing) · Harbor View Advisors · Jacksonville, FL
+
+Jump to: [New York (5)](#new-york-5) · [Chicago and Illinois (1)](#chicago-and-illinois-1) · [Texas (3)](#texas-3) · [Other states (7)](#other-states-7) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
 
@@ -22,8 +22,6 @@ Jump to: [New York (5)](#new-york-5) · [Chicago and Illinois (1)](#chicago-and-
 - [2027 Investment Banking Summer Analyst, Energy](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-energy-dc8f1cc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-free) · Scotiabank · Houston, TX · posted Dec 21
 - [2027 Investment Banking Summer Financial Analyst (Class of 2028) - Atlanta…](https://www.bellavego.com/jobs/houlihan-lokey-2027-investment-banking-summer-financial-analyst-class-of-2028-atlanta-ad25fc6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-free) · Houlihan Lokey · Atlanta, GA · posted Dec 10
 
-**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
-
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
@@ -32,7 +30,7 @@ Jump to: [New York (5)](#new-york-5) · [Chicago and Illinois (1)](#chicago-and-
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-investment-banking-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-investment-banking-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## New York (5)
 
@@ -111,4 +109,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-investment-banking-internships/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-investment-banking-internships/issues/new).
