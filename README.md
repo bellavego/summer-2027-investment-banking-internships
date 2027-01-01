@@ -4,7 +4,7 @@ Summer 2027 investment banking internships still open, by state, for current jun
 
 **17 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-account).** Free account with Google, no card. You need it to apply.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
 
 **Newest free jobs**
 
@@ -18,7 +18,7 @@ Summer 2027 investment banking internships still open, by state, for current jun
 
 - **Jan 3** · [2027 Summer Analyst Program](https://www.bellavego.com/jobs/harbor-view-advisors-2027-summer-analyst-program-924ba1c?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-closing) · Harbor View Advisors · Jacksonville, FL
 
-Jump to: [New York (5)](#new-york-5) · [Chicago and Illinois (1)](#chicago-and-illinois-1) · [Texas (3)](#texas-3) · [Other states (8)](#other-states-8)
+Jump to: [New York (5)](#new-york-5) · [Chicago and Illinois (1)](#chicago-and-illinois-1) · [Texas (3)](#texas-3) · [Other states (8)](#other-states-8) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closest lists:** [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs)
 
@@ -48,6 +48,8 @@ MBA, master's and PhD programs are left out.
 |---|---|---|---|---|
 | First Analysis | [Investment banking intern / venture capital intern summer 2027](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | Chicago, IL | Dec 3 | [Apply](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
 
+**1 newer job in this section** opens to everyone within 3 days. With a free account you can apply now: [see it](#new-in-the-last-3-days-1).
+
 ## Texas (3)
 
 | Employer | Role | Location | Pay per year | Posted | Link |
@@ -69,9 +71,17 @@ MBA, master's and PhD programs are left out.
 | [Fireclay Partners](https://www.bellavego.com/firms/fireclay-partners/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.firm) | [Internship - Investment Banking Analyst (Summer 2027)](https://www.bellavego.com/jobs/fireclay-partners-internship-investment-banking-analyst-summer-2027-9169396?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | Kansas City, MO |  | Sep 26 | [Apply](https://www.bellavego.com/jobs/fireclay-partners-internship-investment-banking-analyst-summer-2027-9169396?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
 | The McLean Group | [Summer Analyst - Mergers & Acquisitions (2027)](https://www.bellavego.com/jobs/the-mclean-group-summer-analyst-mergers-acquisitions-2027-bcae5e5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | McLean, VA |  | Aug 14 | [Apply](https://www.bellavego.com/jobs/the-mclean-group-summer-analyst-mergers-acquisitions-2027-bcae5e5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
 
+## New in the last 3 days (1)
+
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
+
+| Role | Location | Link |
+|---|---|---|
+| Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks | Chicago, IL | [Opens Jan 2](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.locked) · [See it free](https://www.bellavego.com/sign-up?role=1795e45&utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.locked-trial) |
+
 ## This list in numbers
 
-**17 open postings from 14 employers on our board**.
+**18 open postings from 15 employers on our board**.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-investment-banking-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
