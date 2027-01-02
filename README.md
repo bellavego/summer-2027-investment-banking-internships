@@ -2,9 +2,9 @@
 
 Summer 2027 investment banking internships still open, by state, for current juniors (class of 2028).
 
-**17 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
+**18 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
 **Newest free jobs**
 
@@ -14,11 +14,12 @@ Summer 2027 investment banking internships still open, by state, for current jun
 - [2027 KBCM Investment Banking Summer Analyst - Charlotte, NC](https://www.bellavego.com/jobs/keybanc-capital-markets-2027-kbcm-investment-banking-summer-analyst-charlotte-nc-f0dd501?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-free) · KeyBanc Capital Markets · Charlotte, NC · posted Dec 22
 - [2027 Investment Banking Summer Analyst, Energy](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-energy-dc8f1cc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-free) · Scotiabank · Houston, TX · $110K yearly rate · posted Dec 21
 
-**Closing in the next 60 days (1 job)**
+**Closing in the next 60 days (2 jobs)**
 
 - **Jan 3** · [2027 Summer Analyst Program](https://www.bellavego.com/jobs/harbor-view-advisors-2027-summer-analyst-program-924ba1c?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-closing) · Harbor View Advisors · Jacksonville, FL
+- **Jan 14** · [Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://www.bellavego.com/jobs/bmo-capital-markets-governance-and-controls-analyst-summer-2027-co-op-internship-10-weeks-1795e45?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-closing) · BMO Capital Markets · Chicago, IL · $45K-$95K yearly rate
 
-Jump to: [New York (5)](#new-york-5) · [Chicago and Illinois (1)](#chicago-and-illinois-1) · [Texas (3)](#texas-3) · [Other states (8)](#other-states-8) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+Jump to: [New York (5)](#new-york-5) · [Chicago and Illinois (2)](#chicago-and-illinois-2) · [Texas (3)](#texas-3) · [Other states (8)](#other-states-8) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Closest lists:** [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Entry-Level Investment Banking Jobs](https://github.com/bellavego/entry-level-investment-banking-jobs)
 
@@ -42,13 +43,12 @@ MBA, master's and PhD programs are left out.
 | [Cantor Fitzgerald](https://www.bellavego.com/firms/cantor-fitzgerald?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.firm) | [2027 Internship Program: Investment Banking (Real Estate)](https://www.bellavego.com/jobs/cantor-fitzgerald-2027-internship-program-investment-banking-real-estate-7d89211?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | New York, NY |  | Nov 23 | [Apply](https://www.bellavego.com/jobs/cantor-fitzgerald-2027-internship-program-investment-banking-real-estate-7d89211?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
 | LifeSci Partners | [2027 Summer Internships](https://www.bellavego.com/jobs/lifesci-partners-2027-summer-internships-641c0cd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | New York, NY |  | Aug 20 | [Apply](https://www.bellavego.com/jobs/lifesci-partners-2027-summer-internships-641c0cd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
 
-## Chicago and Illinois (1)
+## Chicago and Illinois (2)
 
-| Employer | Role | Location | Posted | Link |
-|---|---|---|---|---|
-| First Analysis | [Investment banking intern / venture capital intern summer 2027](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | Chicago, IL | Dec 3 | [Apply](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
-
-**1 newer job in this section** opens to everyone within 3 days. With a free account you can apply now: [see it](#new-in-the-last-3-days-1).
+| Employer | Role | Location | Pay per year | Posted | Link |
+|---|---|---|---|---|---|
+| [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.firm) | [Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://www.bellavego.com/jobs/bmo-capital-markets-governance-and-controls-analyst-summer-2027-co-op-internship-10-weeks-1795e45?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) · **closes Jan 14** | Chicago, IL | $45K-$95K | Dec 30 | [Apply](https://www.bellavego.com/jobs/bmo-capital-markets-governance-and-controls-analyst-summer-2027-co-op-internship-10-weeks-1795e45?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
+| First Analysis | [Investment banking intern / venture capital intern summer 2027](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | Chicago, IL |  | Dec 3 | [Apply](https://www.bellavego.com/jobs/first-analysis-investment-banking-intern-venture-capital-intern-summer-2027-25581a5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
 
 ## Texas (3)
 
@@ -71,17 +71,18 @@ MBA, master's and PhD programs are left out.
 | [Fireclay Partners](https://www.bellavego.com/firms/fireclay-partners/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.firm) | [Internship - Investment Banking Analyst (Summer 2027)](https://www.bellavego.com/jobs/fireclay-partners-internship-investment-banking-analyst-summer-2027-9169396?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | Kansas City, MO |  | Sep 26 | [Apply](https://www.bellavego.com/jobs/fireclay-partners-internship-investment-banking-analyst-summer-2027-9169396?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
 | The McLean Group | [Summer Analyst - Mergers & Acquisitions (2027)](https://www.bellavego.com/jobs/the-mclean-group-summer-analyst-mergers-acquisitions-2027-bcae5e5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.role) | McLean, VA |  | Aug 14 | [Apply](https://www.bellavego.com/jobs/the-mclean-group-summer-analyst-mergers-acquisitions-2027-bcae5e5?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.apply) |
 
-## New in the last 3 days (1)
+## New in the last 3 days (2)
 
 These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
 
 | Role | Location | Link |
 |---|---|---|
-| Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks | Chicago, IL | [Opens Jan 2](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.locked) · [See it free](https://www.bellavego.com/sign-up?role=1795e45&utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.locked-trial) |
+| 2027 Strategic Insights Summer Analyst (UMiami) | San Francisco, CA | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.locked) · [See it free](https://www.bellavego.com/sign-up?role=07a765a&utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.locked-trial) |
+| 2027 Strategic Insights Summer Analyst (UT Austin) | San Francisco, CA | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.locked) · [See it free](https://www.bellavego.com/sign-up?role=4d7be1b&utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.locked-trial) |
 
 ## This list in numbers
 
-**18 open postings from 15 employers on our board**.
+**20 open postings from 15 employers on our board**.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-investment-banking-internships/issues/new?template=role.yml).
 
