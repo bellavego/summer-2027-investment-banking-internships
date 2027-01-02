@@ -1,8 +1,10 @@
 # Summer 2027 Investment Banking Internships
 
+**As of January 2, 2027, 18 summer 2027 investment banking internships are open and free to read here, at 15 employers, including Scotiabank (3), JPMorgan Chase (2) and Angle Advisors.** The next closing date is January 3, 2027, at Harbor View Advisors.
+
 Summer 2027 investment banking internships still open, by state, for current juniors (class of 2028).
 
-**18 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
+Updated once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
@@ -101,7 +103,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=summer-2027-investment-banking-internships&utm_content=summer-2027-investment-banking-internships.trial). Free with a Google account, no card.
 
 ## Related lists
 
